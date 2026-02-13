@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Stylish Tic Tac Toe</title>
+  <link rel="stylesheet" href="tic.css">
+</head>
+<body>
+
+<div class="game-container">
+
+  <h1>Tic Tac Toe</h1>
+
+  <div class="player-input">
+    <input id="playerX" placeholder="Player X Name">
+    <input id="playerO" placeholder="Player O Name">
+    <button onclick="startGame()">Start Game</button>
+  </div>
+
+  <h2 id="status">Enter player names to begin</h2>
+
+  <div id="board"></div>
+
+  <button class="restart" onclick="resetGame()">Restart</button>
+
+</div>
+
+<script src="tic.js"></script>
+</body>
+</html>
